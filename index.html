@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Morango - Strawberry Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🍓 Strawberry Runner 🍓</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">Pontuação:</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Vidas:</span>
+                    <span class="value" id="lives">3</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <!-- Personagem principal -->
+            <div class="strawberry-player" id="strawberryPlayer"></div>
+
+            <!-- Obstáculos aparecerão aqui dinamicamente -->
+        </div>
+
+        <div class="game-footer">
+            <div id="gameOverScreen" class="game-over-screen hidden">
+                <div class="game-over-content">
+                    <h2>Game Over!</h2>
+                    <p>Pontuação Final: <span id="finalScore">0</span></p>
+                    <button id="restartBtn" class="btn-restart">Jogar Novamente</button>
+                </div>
+            </div>
+
+            <div class="controls-info">
+                <p>Use <span class="key">ESPAÇO</span> ou <span class="key">SETA PARA CIMA</span> para pular</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
